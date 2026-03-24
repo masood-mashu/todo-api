@@ -6,7 +6,9 @@
   "scripts": {
     "start": "node src/server.js",
     "dev": "nodemon src/server.js",
-    "test": "node --test"
+    "test": "node --test",
+    "smoke": "powershell -ExecutionPolicy Bypass -File ./scripts/smoke-test.ps1",
+    "smoke:auto": "powershell -ExecutionPolicy Bypass -File ./scripts/smoke-auto.ps1"
   },
   "keywords": [
     "todo",
